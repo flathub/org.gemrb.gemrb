@@ -66,9 +66,9 @@ modules:
       - -DOPENGL_BACKEND=OpenGL
     sources:
       - type: archive
-        url: https://api.github.com/repos/gemrb/gemrb/zipball/v0.9.5
+        url: https://api.github.com/repos/gemrb/gemrb/zipball/v0.9.6
         dest-filename: gemrb.zip
-        sha256: 163e27e75dfb003867d29b23212ad8d0941d7db29f7e55346e60db614bfca455
+        sha256: 225c86383b8b9a1df82be372091e11b8e1da5f7fdebc16a8216dd62a2845af7a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/gemrb/gemrb/releases/latest
